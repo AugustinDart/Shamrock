@@ -24,8 +24,10 @@
 
 #define NODE_EDGES(X_RO, X_RW)                                                                     \
     X_RO(shamrock::solvergraph::IDataEdge<Tscal>, G)                                               \
+    X_RO(shamrock::solvergraph::IDataEdge<Tscal>, c)                                               \
     X_RO(shamrock::solvergraph::IDataEdge<Tscal>, epsilon)                                         \
     X_RO(shamrock::solvergraph::IDataEdge<std::vector<Tvec>>, positions)                           \
+    X_RO(shamrock::solvergraph::IDataEdge<std::vector<Tvec>>, velocities)                          \
     X_RO(shamrock::solvergraph::IDataEdge<std::vector<Tscal>>, masses)                             \
     X_RW(shamrock::solvergraph::IDataEdge<std::vector<Tvec>>, acc_ext)
 
