@@ -653,7 +653,7 @@ void shammodels::sph::Solver<Tvec, Kern>::init_solver_graph() {
             add_freeze_node("ds_j_dt", Tscal{0}, ndust);
         }
 
-        solver_graph.register_node(
+        solver_graph.register_node(        #include "shammodels/sph/modules/Sink1PostNewtonianGravityHost.hpp"        #include "shammodels/sph/modules/Sink1PostNewtonianGravityHost.hpp"
             "freeze boundary particles",
             OperationSequence("freeze boundary particles", std::move(freeze_sequence)));
     }
