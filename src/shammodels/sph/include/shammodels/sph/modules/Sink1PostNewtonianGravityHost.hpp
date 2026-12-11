@@ -81,7 +81,7 @@ namespace shammodels::sph::modules {
                            - 2.0 * (2 + eta) * G * M / ((rij_scal + epsilon)) * nij
                            - 1.5 * eta * vij_nij * vij_nij * nij - 2.0 * (2 - eta) * vij_nij * vij);;
                 }
-                acc_ext[i] = sum;
+                acc_ext[i] += sum;
             }
         }
 
